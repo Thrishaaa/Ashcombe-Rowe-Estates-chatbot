@@ -1,0 +1,4 @@
+# Opt fully local models / embeddings (no API key needed)
+langchain-ollama>=0.2
+langchain-huggingface>=0.1
+sentence-transformers>=3.0

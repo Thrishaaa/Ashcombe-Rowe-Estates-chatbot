@@ -1,0 +1,13 @@
+# --- core (always needed) ---
+langchain-core>=0.3
+langgraph>=0.2
+langchain-community>=0.3
+faiss-cpu>=1.8
+pandas>=2.0
+pydantic>=2.5
+python-dotenv>=1.0
+rapidfuzz>=3.0
+pytest>=8.0
+
+langchain-openai>=0.3          # openai, openrouter, cerebras
+langchain-groq>=0.2            # groq
